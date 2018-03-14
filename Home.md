@@ -26,3 +26,5 @@
 5. Run a python script "landmark2Table.py", which flattens the "landmarks.txt" into a tab-limited text file of "LMTable.txt".
 6. Import "LMTable.txt" into ImageJ as a Results Table.
 7. Run an ImageJ macro "TurboRegBatchRigidBody" that repetitively calls TurboReg to transform the images with reference to the given landmarks. 
+Or alternatively,
+7. Run "python rigidBody.py LMTable.txt --noindex --noheader" will output "rigidBody.txt" to be used in "back2Origin_RigidBody.java"
